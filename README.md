@@ -35,7 +35,7 @@ sudo apt install build-essential linux-headers-$(uname -r)
 ## Quick Install
 
 ```bash
-git clone https://github.com/youruser/rtl8188fu /usr/src/rtl8188fu-1.0
+git clone https://github.com/Mr-DS-ML-85/rtl8188fu /usr/src/rtl8188fu-1.0
 cd /usr/src/rtl8188fu-1.0
 sudo bash install.sh
 ```
